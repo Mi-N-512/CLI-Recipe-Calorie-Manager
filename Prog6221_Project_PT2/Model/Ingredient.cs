@@ -26,8 +26,8 @@ namespace RecipeCreatorApp.Model
             Calories = calories;
             FoodGroup = foodGroup;
         }
-    }
-}
+    }// end of class
+}//end of namespace
 
 
 

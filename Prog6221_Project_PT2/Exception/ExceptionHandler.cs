@@ -21,8 +21,8 @@ namespace RecipeCreatorApp.Util
         {
             Console.WriteLine(message);
         }
-    }
-}
+    }//end of class
+}//end of namespace
 
 /*
 Bibliography
